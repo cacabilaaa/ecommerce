@@ -1,13 +1,6 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daftar Produk</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-</head>
-<body>
-<div class="container mt-5">
+@extends('layouts.app')
+
+@section('content')
     <h1>Daftar Produk</h1>
 
     <!-- PERBAIKAN 1: Menampilkan pesan sukses dari Controller (Session Flash) -->
@@ -61,9 +54,4 @@
             @endforelse
         </tbody>
     </table>
-</div>
-
-<!-- Tambahan Script Bootstrap agar tombol close (X) pada alert berfungsi -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-</body>
-</html>
+@endsection
